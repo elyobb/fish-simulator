@@ -1,2 +1,41 @@
-*.vscode
-Logs
+# Unity-generated directories at the project root
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/ExportedObj/
+/AssetStoreTools/
+# Local editor and IDE state
+/.vs/
+/.vscode/
+/.idea/
+/.gradle/
+/*.csproj
+/*.sln
+/*.slnx
+/*.unityproj
+/*.user
+/*.suo
+/*.pidb
+/*.booproj
+/*.userprefs
+/*.opendb
+/*.VC.db
+/*.csproj.meta
+/*.sln.meta
+/*.pidb.meta
+# OS files, crash logs, packaged builds
+.DS_Store
+Thumbs.db
+/sysinfo.txt
+/*.log
+/*.apk
+/*.aab
+/*.app
+/*.unitypackage
+# Keep Assets and all accompanying .meta files, Packages and ProjectSettings.
